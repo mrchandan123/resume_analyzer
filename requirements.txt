@@ -1,0 +1,5 @@
+spacy
+pdfminer.six
+python-docx
+PyMuPDF
+pandas
